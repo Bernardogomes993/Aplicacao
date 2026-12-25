@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-MKn5NWVBEuQXJE7TSKSgPUmMiSCmVTfCsR+VSSeQpHnoyJQZZFn/kBn+Ht5jZDPQ" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>CampusBoleia</title>
+</head>
+<body>
+     <header>
+        <div class="contentor-logo">
+            <div class="logo">
+                <i class="fa-solid fa-car-on"></i>
+            </div>
+            
+            <h1 class="titulo-app">CampusBoleia</h1>
+        </div>
+    </header>
+
+    <section class="main-section-criarContaForm">
+        <div class="contentor-validacao">
+            <p>Enviámos um código de verificação com 6 digítos para</p>
+            <p id="emailDestino"> email_principal@email.com</p>
+            <div class="otp" data-bs-otp>
+                    <input type="text"  id="otpInput" class="otp-input" maxlength="6" inputmode="numeric" autocomplete="one-time-code" aria-label="Verification code" >            
+            </div>                  
+            <p>O código é validado automaticamente assim que os 6 dígitos forem preenchidos.</p>
+            <p id="contadorTempo">Tem 60 segundos para introduzir o código</p>
+            <p id="mensagemCodigo" class="mt-2 fw-semibold"></p>
+            <a href="#" id="linkReenviarCodigo">Reenviar Código</a>
+        </div>
+    </section>
+
+     <footer>
+        <section class="section-footer-1">
+
+            <form class="contentor-formulario-footer">
+                <h3>Contacte-nos</h3>
+                <div>
+                    <label for="sizesInputDefault" class="form-label">Nome: </label>
+                    <input class="form-control" type="text" id="sizesInputDefault" placeholder="Nome" aria-label="Default input example" required>
+                </div>
+
+                <label for="exampleFormControlInput" class="form-label mb-2">Email: </label>
+                <input type="email" class="form-control" id="exampleFormControlInput" placeholder="email@exemplo.com" required>
+
+                
+                <div class="form-field">
+                    <label for="exampleFormControlTextarea2" class="form-label">Mensagem</label>
+                    <textarea class="form-control" id="exampleFormControlTextarea2" placeholder="Mensagem" rows="4" required></textarea>
+                </div>
+                
+                <button type="submit">Enviar</button>
+            </form>
+
+           <div class="contentor-logo-2">
+                <div class="logo">
+                    <i class="fa-solid fa-car-on"></i>
+                </div>
+            <h1 class="titulo-app-2">CampusBoleia</h1>
+        </div>   
+        </section>
+
+        <section class="section-footer-2">
+            <p>Copyright Reserved 2026 &copy;</p>
+        </section>
+        
+    </footer>
+    <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+</html>
