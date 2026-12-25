@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <title>CampusBoleia</title>
+</head>
+<body>
+      <header class="header-contentor">
+        <div class="novoContentor-menu"> 
+            <div class="logo">
+                <i class="fa-solid fa-car-on fa-2x"></i>
+            </div>            
+            <h1 class="titulo-app">CampusBoleia</h1>
+            
+            <nav class="nav">
+                <a class="nav-link " aria-current="page" href="paginaPrincipal.html">Home</a>
+                <a class="nav-link" href="publicarViagem.html" >Publicar Viagem</a>
+                <a class="nav-link" href="#">Meus Carros</a>
+                <a class="nav-link" href="#">Viagens Publicadas</a>
+                <a class="nav-link" href="#">Viagens Reservadas</a>
+            </nav>
+        
+            <div class="profile-div">
+                <span id="nomeUtilizadorHeader" class="me-2 fw-semibold"></span>
+                <i class="fa-regular fa-user fa-2x" id="profile-image" ></i>
+                <button id="btnLogout" class="btn btn-sm btn-outline-danger ms-2">Sair</button>
+
+
+            </div>
+        </div>
+    </header>
+
+    <section class="main-sectionDetalhes">
+        <h2 class="detalhes-titulo">Detalhes da Viagem</h2>
+        <div class="card card-detalhes">
+            <div class="card-header" style="background-color:#D3C0B2;">
+                <h4 id="detalheTitulo" style="color:#1D1816;"><i class="fa-solid fa-route"></i> ESTGOH → Coimbra</h4>
+            </div>
+            <ul class="list-group list-group-flush">
+                <li class="list-group-item">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <strong>Origem:</strong> <span id="detalheOrigem"></span>
+                </li>
+                <li class="list-group-item">
+                    <i class="fa-solid fa-flag-checkered"></i>
+                    <strong>Destino:</strong> <span id="detalheDestino"></span>
+                </li>
+                <li class="list-group-item">
+                    <i class="fa-solid fa-calendar-days"></i>
+                    <strong>Data:</strong> <span id="detalheData"></span>
+                </li>
+                <li class="list-group-item">
+                    <i class="fa-solid fa-chair"></i>
+                    <strong>Vagas disponíveis:</strong> <span id="detalheLugares"></span>
+                </li>
+                <li class="list-group-item">
+                    <i class="fa-solid fa-user"></i>
+                    <strong>Condutor:</strong> <span id="condutorInfo"></span>
+                </li>
+            </ul>
+        </div>
+
+    <div class="d-flex gap-2 flex-wrap justify-content-center boleia-informacao">
+        <span class="badge bg-success">Disponível</span>
+        <span class="badge bg-dark"><i class="fa-solid fa-ban-smoking"></i> Sem fumar</span>
+        <span class="badge bg-dark"><i class="fa-solid fa-suitcase"></i> Bagagem pequena</span>
+    </div>
+    <h2>Mapa do Itinerário</h2>
+    <div class="contentor-mapa">
+        <figure class="figure">
+        
+            <iframe 
+                    id="detalheMapa"
+                    class="card-img-top img-itinerario2"
+                    src="https://maps.google.com/maps?saddr=ESTGOH,Oliveira+do+Hospital&daddr=Coimbra&output=embed"
+                    loading="lazy"
+                    allowfullscreen
+                    title="Mapa do itinerário">
+                        
+            </iframe>
+        <a id="detalheLinkMapa" href="https://www.google.com/maps/dir/?api=1&origin=ESTGOH,Oliveira+do+Hospital&destination=Coimbra" target="_blank">
+            Abrir percurso no Google Maps
+        </a>
+        <figcaption class="figure-caption" style="color:#1D1816; font-weight: bold">Mapa do itinerário </figcaption>
+     
+    </figure>
+    </div>
+    </section>
+
+    <section class="section-2-detalhesViagem">
+
+        <div class="contentor-custo">
+            <h2><span class="custo-detalhes"> Custo: </span> <span id="detalheCusto" class="preco-detalhes">3&euro; </span></h2>
+            <p>É acertado durante a viagem entre o condutor e o passageiro</p>
+        </div>
+
+        <button  class="reservar-detalhes" id="btnReservar"><i class="fa-solid fa-car"></i>  Reservar</button>
+        <button class="reservar-detalhes d-none" id="btnListaEspera">
+                <i class="fa-solid fa-clock"></i> Entrar em Lista de Espera
+        </button>
+    </section>
+
+      <footer>
+        <section class="section-footer-detalhes">
+
+            <form class="contentor-formulario-footer">
+                <h3>Contacte-nos</h3>
+                <div>
+                    <label for="sizesInputDefault" class="form-label">Nome: </label>
+                    <input class="form-control" type="text" id="sizesInputDefault" placeholder="Nome" aria-label="Default input example" required>
+                </div>
+
+                <label for="exampleFormControlInput" class="form-label mb-2">Email: </label>
+                <input type="email" class="form-control" id="exampleFormControlInput" placeholder="email@exemplo.com" required>
+
+                
+                <div class="form-field">
+                    <label for="exampleFormControlTextarea2" class="form-label">Mensagem</label>
+                    <textarea class="form-control" id="exampleFormControlTextarea2" placeholder="Mensagem" rows="4" required></textarea>
+                </div>
+                
+                <button type="submit">Enviar</button>
+            </form>
+
+            
+            <nav class="nav flex-column">
+                <h2 style="color:black">Páginas</h2>
+                <a class="nav-link " aria-current="page" href="paginaPrincipal.html">Home</a>
+                <a class="nav-link" href="publicarViagem.html">Publicar Viagem</a>
+                <a class="nav-link" href="#">Meus Carros</a>
+                <a class="nav-link" href="#">Viagens Publicadas</a>
+                <a class="nav-link" href="#">Viagens Reservadas</a>
+            </nav>
+            
+
+           <div class="contentor-logo-2">
+                <div class="logo">
+                    <i class="fa-solid fa-car-on" ></i>
+                </div>
+            <h1 class="titulo-app-2">CampusBoleia</h1>
+        </div>   
+        </section>
+
+        <section class="section-footer-detalhes2">
+            <p>Copyright Reserved 20216 &copy;</p>
+        </section>
+        
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
