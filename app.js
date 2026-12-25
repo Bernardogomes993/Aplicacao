@@ -162,16 +162,15 @@ if(formPublicarViagem){
       
         mensagemForm.textContent = "Viagem publicada com sucesso!";
         mensagemForm.className ="mt-2 fw-semibold msg-sucesso";
+        formPublicarViagem.reset();
         setTimeout(() => {
-                mensagemForm.textContent = "";
-                mensagemForm.className = "mt-2 fw-semibold";
-            }, 3000);
-
-            formPublicarViagem.reset();
-        });
+            window.location.href = "paginaPrincipal.html";
+        }, 1500);
+    });
+        
 
     formPublicarViagem.addEventListener("input", () => {
-    mensagemForm.textContent = "";
+        mensagemForm.textContent = "";
     });
 }
 
